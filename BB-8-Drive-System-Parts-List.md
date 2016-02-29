@@ -4,7 +4,7 @@
 * [3/8″ Shaft (3″)](http://www.mcmaster.com/mv1454704298/#catalog/6061K418)
 * [3/8″ Bearings Qt. 4](http://www.mcmaster.com/mv1454704298/#catalog/60355K504)
 * [1/4″ Shaft 12″ x1](http://www.mcmaster.com/mv1454704298/#catalog/5947K11)
-* [Timing Pully](x4](http://www.mcmaster.com/mv1454704298/#catalog/6495K23)
+* [Timing Pully x4](http://www.mcmaster.com/mv1454704298/#catalog/6495K23)
 * [Timing Belt x2](http://www.mcmaster.com/mv1454704298/#catalog/6484K702)
 
 **Servo City**
